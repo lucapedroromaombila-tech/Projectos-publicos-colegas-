@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instituto-Politecnico-GBL-Candidaturas</title>
+    <link rel="stylesheet" href="css/index.css">
+
+    <style>
+        .date{
+            background-color: #ff0000;
+        }
+        .cadastro-user{
+            display: block;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+
+            background-color: #061624;
+            color: #ffffff;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            max-width: 500px;
+        }
+        form button {
+            padding: 12px;
+            background-color: #ffffff;
+            color: #292d3e;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<!-- CABESALHO SITE -->
+    <header>
+        <div>
+            <img src="img/beca.jpg" alt="logo-site">
+            <h3>Instituto Politecnico GBL</h3>
+        </div>
+
+        <menu>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cursos.html">Nossos Cursos</a></li>
+                <li><a href="cadastro.html">Cadastramento</a></li>
+            </ul>
+        </menu>
+    </header>
+
+    <main>
+
+        <div class="date">
+            <h3>VAGAS DISPONIVEIS ATE O DIA ... </h3>
+            <h3>Texte presencial inicia no dia (dia/mes/ano) e termina dia (dia/mes/ano)</h3>
+        </div>
+
+        <div class="cadastro-user">
+            <h1>Cadastramento</h1>
+
+            <form action="#" method="api">
+
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" placeholder="digite o nome completo" required>
+
+                <label for="bi">Numero do Bilhete:</label>
+                <input type="number" id="bi" placeholder="digite numero do BI:" required>
+
+                <label for="docmunto">Sertificado</label>
+                <input type="file" id="documento" required>
+
+                <label for="foto">Fotografia</label>
+                <input type="file" id="foto">
+
+                <label for="sexo">sexo: <br>
+                    <label for="m">Masculino:  <input type="radio" id="m" name="sexo" value="M"></label>
+                    <label for="f">Feminino: <input type="radio" id="f" name="sexo" value="F"></label>
+                </label>
+
+                <label for="curso">Curso disponiveis:</label>
+                <select id="curso" name="curso">
+                    <option value="inf">Engenharia Informatica</option>
+                    <option value="elec">Engenharia Eletrica</option>
+                    <option value="cont">Contabilidade e Gestao</option>
+                </select><br><br>
+
+                <p>
+                    
+                        O GBL é uma istituição privada.
+                        Para estudares connosco, tens que respeitar as regras.
+                        Quem não respeita, não entra...
+
+                </p>
+
+                <label for="regras"><input type="checkbox" id="regras" name="regras"> Li e aceito o regulamento da escola</label><br><br>
+
+                <div>
+                    <button type="submit">Enviar inscrição</button>
+                    <button type="reset">Limpar</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            <h3><a href="index.html">Instituto Politecnico GBL</a></h3>
+            <p> Benfica, Bairro Estendas, Luanda - Angola</p>
+            <p> Contacto: <strong>+244 921 110 733</strong></p>
+        </div>
+        <div>
+            <p>&copy; 2026 GBL - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

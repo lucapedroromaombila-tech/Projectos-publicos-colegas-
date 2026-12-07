@@ -1,0 +1,223 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    font-family:'Times New Roman', Times, serif;
+    background-color: #f9fafd;
+    color: #000000;
+    line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* CABESALHO - SITE */
+
+header{
+    width: 100%;
+    min-height: 100px;
+    padding: 18px 5%;
+    background-color: #a8aeb0;
+    color:#0518ea;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items:flex-end;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 3px solid #edeff1;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.737);
+}
+
+header div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+header > div > img{
+    width: 80px;
+    border-radius: 87%;
+    border-top-left-radius:25% ;
+    border-top-right-radius:25% ;
+}
+
+header > div > img:hover{
+    transform: scale(1.19);
+}
+
+header > div > h3{
+    text-transform:uppercase;
+}
+
+menu > ul {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+menu > ul > li {
+        background-color: #061624;
+    padding: 9px 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+ul > li> a {
+    color:#00337f;
+    font-weight: bold;
+}
+
+menu> ul >  li:hover {
+    background-color: #56b0ff;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+
+.apresentacao {
+    position: relative;
+    height: 550px;
+    background: linear-gradient(rgba(0, 0, 0, 0.379)),  url('../img/instituto.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #f4f4f4;
+    padding: 0 20px;
+}
+.apresentacao h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+}
+
+.apresentacao p , .sobre p{
+    font-size: 1.3rem;
+    max-width: 800px;
+    color: #edeff1;
+}
+
+.botoes{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+
+    padding-top: 10px;
+    padding-bottom: 0;
+}
+button {
+    width: 160px;
+    height: 36px;
+    color:#142ef3;
+    background-color: #011a2f00;
+    font-weight: bold;
+    border-radius: 9px;
+}
+button:hover{
+    background-color: #011a2f;
+
+}
+button,a{
+    color:#142ef3;
+}
+span{
+
+    color: rgb(255, 0, 0);
+
+}
+
+.servicos , .sobre{
+    padding: 80px 10%;
+    background: #061624;
+    text-align: center;
+}
+#sobre1{
+    background: linear-gradient(rgba(0, 0, 0, 0.379)),  url('../img/Laboratório_de_Informática_\(Sala_106_do_Centro_de_Aulas_Pequi\).jpg');
+    background-size: cover;
+    background-position: center;
+}
+#sobre1 , ul{
+    list-style: none;
+    gap: 15px;
+}
+.lista{
+    margin: 20px;
+    padding: 9px 4px;
+    border-radius: 6px;
+    transition: 0.3s;
+    color: #ffffff;
+}
+.servicos , h2{
+    color: #ffffff;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+.cursos{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+
+}
+ .card{
+    background:blue;
+    color: white;
+    padding: 35px;
+    width: 280px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+.card:hover {
+    background-color: #061624;
+    color: #0518ea;
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px  #0518ea;
+}
+
+
+
+/* RODAPÉ */
+footer {
+    background: #100f0f;
+    color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+footer p {
+    margin: 5px 0;
+    opacity: 0.9;
+}
+
+footer a {
+    color: #f4f4f4;
+}
+
+
