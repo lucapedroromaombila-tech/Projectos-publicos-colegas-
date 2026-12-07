@@ -1,0 +1,89 @@
+
+* {
+    margin: 0%;
+}
+header {
+    background-color: goldenrod;
+    color: black;
+    top: 0%;
+    position: sticky;
+    padding: 28px 6%;
+    display: flex;
+    justify-content: space-between;   
+}
+section img {
+    border-radius: 10px;
+}
+img{width: 300px;}
+img{height: 300px;}
+header h1 span {
+    color: gold;
+}
+h2 span{color: gold ;}
+
+nav a {
+    color: black;
+    padding: 10px;
+    font-weight: bolder;
+    text-decoration: none;
+}
+nav a:hover {
+
+    border-radius: 10px;
+    color: white;
+    background-color: black;
+}
+
+button, .botao {
+    background: bisque;
+    color: #111;
+    
+    padding: 12px 18px;
+    
+    border-radius: 5px;
+    
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    color: goldenrod;
+    background-image: url("oculos/foto-lilas.jpg");
+    background-size: 100% 100%;
+    height: auto;
+}
+
+
+.hero h2 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 100px;
+}
+
+#produtos, #sobre, #contacto {
+    padding: 40px 6%;
+    text-align: center;
+}
+
+#pesquisa {
+    padding: 12px;
+    width: min(100%, 350px);
+    margin: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+#contacto {
+    background: #222;
+    color: white;
+    line-height: 2;
+}
+
+footer {
+    background-color: goldenrod;
+    color: black;
+    text-align: center;
+    padding: 10px;
+}
