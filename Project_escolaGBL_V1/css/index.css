@@ -35,7 +35,7 @@ header{
     justify-content: space-between;
     align-items:flex-end;
     flex-wrap: wrap;
-    position: sticky;
+    position: fixed;
     top: 0;
     z-index: 10;
     border-bottom: 3px solid #edeff1;
@@ -159,18 +159,39 @@ span{
     background: linear-gradient(rgba(0, 0, 0, 0.379)),  url('../img/Laboratório_de_Informática_\(Sala_106_do_Centro_de_Aulas_Pequi\).jpg');
     background-size: cover;
     background-position: center;
+    text-align: center;
 }
-#sobre1 , ul{
-    list-style: none;
-    gap: 15px;
+
+.div{
+    text-align:justify;
+    text-decoration: underline;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
 }
-.lista{
-    margin: 20px;
-    padding: 9px 4px;
-    border-radius: 6px;
-    transition: 0.3s;
-    color: #ffffff;
+
+.tabelas{
+    display: flex;
+    flex-direction:column;
+    justify-content:space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
 }
+
+table{
+    border: #28c9ff 4px solid;
+    text-align: center;
+    text-decoration: solid ;
+    font-size:25px ;
+    color: rgb(138, 226, 255);
+    border-radius: 9px;
+    background-color: #000000;
+}
+thead{
+    background-color: #011a2f;
+    color: #f4f4f4;
+}
+
 .servicos , h2{
     color: #ffffff;
     margin-bottom: 30px;
@@ -183,6 +204,7 @@ span{
     gap: 25px;
     margin-top: 40px;
     flex-wrap: wrap;
+
 
 }
  .card{
