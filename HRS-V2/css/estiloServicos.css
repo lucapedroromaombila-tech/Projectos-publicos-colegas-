@@ -1,0 +1,85 @@
+*{
+    margin: 0%;
+}
+
+ /* ------------------cabecalho e corpo (inicio)-----------------------*/
+header{
+    background-color: bisque;
+    padding: 4px;
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    top: 0%;
+    border-bottom: 2px solid white;
+}
+header div img {
+    width: 70px;
+    height: 70px;
+    border-radius: 100%w;
+    border-radius: 8px;
+    box-shadow: 8px 8px 8px rgb(176, 155, 36);
+}
+header menu nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+    padding: 8px;
+    border-radius: 8px;
+}
+header menu nav a:hover {
+    text-decoration: none;
+    color: white;
+    background-color: rgb(90, 81, 31);
+    padding: 8px;
+    border-radius: 8px;
+}
+header menu nav {
+    text-align: end;
+    margin-top: 3%;
+}
+body {
+    background-color: beige;
+    color: black;
+}
+/*--------------------- cabecalho e corpo (fim)-------------------------- */
+
+
+/*----------------------- ESTILO SERVICOS (INICIO) ---------------------------*/
+main {
+    margin: 4%;
+}
+main article {
+    background-color: bisque;
+    padding: 10px;
+    color: black;
+}
+main section {
+    display: flex;
+    gap: 15px;
+    color: black;
+}
+main section div {
+    border: 2px solid black;
+    padding: 10px;
+    color: black;
+    border-radius: 10px;
+    display: flex;
+}
+main section div img {
+    width: 99.9%;
+    height: 99%;
+    border-radius: 10px;
+}
+
+/*----------------------- ESTILO SERVICO (FIM) ---------------------------*/
+
+
+/*----------------------- RODAPE---------------------------*/
+footer {
+    color: black;
+    padding: 10px;
+    font-size: large;
+    font-weight: 300;
+    text-align: center;
+    background-color: bisque;
+}

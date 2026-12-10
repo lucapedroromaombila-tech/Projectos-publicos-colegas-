@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estiloReservas.css">
+    <title>HSR | Reservas</title>
+</head>
+<body>
+    <header>
+        <div>
+            <a href="index.html"><img src="image/logo.jpg" alt="logotipodaEmpresa"></a>
+        </div>
+        <menu>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="reservas.html">Reservas</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </menu>
+    </header>
+    <main>
+        <section>
+            <fieldset>
+                <h1 style="text-align: center;color: rgb(183, 167, 79);">Hotel Sorriso Real</h1>
+                <h4 style="text-align: center;color: rgb(145, 126, 14);">Faça a sua Reserva</h4>
+                <hr>
+                <form action="#" method="post">
+                    <div>
+                        <label for="nome" ><strong>Nome</strong></label>
+                        <input type="text" id="nome" class="input" placeholder="Insira o seu nome aqui" required>
+                    </div>
+                    <div>
+                        <label for="email" ><strong>E-mail</strong></label>
+                        <input type="email" id="email" class="input" placeholder="insira um email" required>
+                    </div>
+                    <div>
+                        <label for="entrada" ><strong>Entrada</strong></label>
+                        <input type="date" id="entrada" class="input">
+                    </div>
+                    <div>
+                        <label for="saida" ><strong>Saída</strong></label>
+                        <input type="date" id="saida" class="input">
+                    </div>
+                    <div>
+                        <label for="escolha"><strong>Numero de hóspede</strong></label>
+                        <select id="escolha">
+                            <option value="">1</option>
+                            <option value="">2</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="tipo-quarto"><strong>Tipo de Quarto</strong></label>
+                        <select id="tipo-quarto">
+                            <option value="">Standard</option>
+                            <option value="">Deluxe</option>
+                            <option value="">Real</option>
+                        </select>
+                    </div>
+                    <div>
+                        <input type="submit" value="Reservar agora">&nbsp;
+                        <input type="reset" value="Cancelar">
+                    </div>
+                </form>
+                <h6 style="text-align: center;">Luanda, Angola. Chekin apartir das 15h. Cancelamento gratuito até 48h</h6>
+            </fieldset>
+        </section>
+    </main>
+    <footer>
+        &copy; 2026-HSR-HotelSorrisoReal-Angola(Luanda)-Todos direitos reservados
+    </footer>
+</body>
+</html>
